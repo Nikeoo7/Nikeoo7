@@ -18,10 +18,10 @@ I build and maintain high-traffic e-commerce web applications. Over 4+ years at 
 
 ## Technical skills
 
-- **Frontend:** React.js, Redux, TypeScript, JavaScript (ES6+), HTML5, CSS3, Emotion, React Router
-- **Rendering and performance:** Server-side rendering, code splitting, lazy loading, virtualization, Core Web Vitals
-- **Backend integration:** Node.js, Express, REST APIs, Backend-for-Frontend
-- **Cloud and tooling:** AWS S3, CloudFront Functions, Git, Jest, CI/CD, Jira
+- **Frontend:** React.js, Next.js, Redux, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Emotion, React Router
+- **Rendering and performance:** Server-side rendering, code splitting, lazy loading, virtualization, Core Web Vitals, Lighthouse
+- **Backend integration:** Node.js, Express, REST APIs, Backend-for-Frontend, MongoDB
+- **Cloud and tooling:** AWS S3, CloudFront Functions, Git, GitHub Actions, Jest, Vitest, React Testing Library, CI/CD, Jira
 
 ## Engineering interests
 
@@ -29,7 +29,11 @@ Frontend performance, server-side rendering, API design between the UI and backe
 
 ## Featured projects
 
-Portfolio projects are in progress and will be listed here as they are published.
+| Project | What it shows |
+|---|---|
+| [WebVitals Watch](https://github.com/Nikeoo7/webVitalsWatch) | Full-stack Core Web Vitals monitor: Next.js, Express and MongoDB. Scheduled Lighthouse checks, trend charts, regression alerts, JWT auth with rotating refresh tokens, and tests and CI. |
+
+More projects will be added as they are published.
 
 <!--
 Uncomment each row only when the repository is public and complete.
