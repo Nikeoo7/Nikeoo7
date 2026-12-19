@@ -1,6 +1,6 @@
 # Nikesh C
 
-**Frontend Engineer | React.js, TypeScript, JavaScript** · Coimbatore and the Nilgiris, India · Open to frontend and full-stack roles
+**Frontend Engineer | React.js, TypeScript, JavaScript** · Coimbatore and The Nilgiris, India · Open to frontend and full-stack roles
 
 I build and maintain high-traffic e-commerce web applications. Over 4+ years at CaratLane I have worked across the frontend and the backend layers that support it: server-side rendering, API aggregation, authentication flows, analytics and performance.
 
