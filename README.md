@@ -1,19 +1,20 @@
 # Nikesh C
 
-**Frontend Engineer | React.js, TypeScript, JavaScript** · The Nilgiris, India
+**Frontend Engineer | React.js, TypeScript, JavaScript** · Coimbatore and the Nilgiris, India · Open to frontend and full-stack roles
 
 I build and maintain high-traffic e-commerce web applications. Over 4+ years at CaratLane I have worked across the frontend and the backend layers that support it: server-side rendering, API aggregation, authentication flows, analytics and performance.
 
 ## Experience summary
 
-**Software Engineer II, CaratLane** (Apr 2024 - present)
+**Software Engineer II, CaratLane** (Apr 2024 - present)  
 **Software Engineer I, CaratLane** (Jun 2022 - Mar 2024)
 
 - Delivered the React 16 to React 18 upgrade of a large-scale production application
-- Improved Core Web Vitals: LCP from 7s to 2.5s, TBT from 1500ms to 350ms, CLS from 0.105 to 0
-- Reduced the main JavaScript chunk by 100 KB (gzipped)
+- Improved Core Web Vitals: LCP from 7s to 2.5s (64%), TBT from 1500ms to 350ms (77%), CLS from 0.105 to 0
+- Reduced the main JavaScript chunk by 100 KB (gzipped) and total bundle size by 12%
 - Built a Backend-for-Frontend layer that aggregates multiple APIs through server-to-server calls
 - Implemented passwordless and social login, and server-side Google Tag Manager with Stape
+- Recognized with the Ace of CaratLane and Dazzler of CaratLane awards
 
 ## Featured projects
 
@@ -27,7 +28,7 @@ I build and maintain high-traffic e-commerce web applications. Over 4+ years at 
 - **Frontend:** React.js, Next.js, Redux Toolkit, RTK Query, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Emotion, React Router
 - **Rendering and performance:** Server-side rendering, code splitting, lazy loading, virtualization, Core Web Vitals, Lighthouse
 - **Backend and real-time:** Node.js, Express, REST APIs, Backend-for-Frontend, WebSockets, Yjs (CRDTs), MongoDB
-- **Cloud and tooling:** AWS S3, CloudFront Functions, Git, GitHub Actions, Jest, Vitest, React Testing Library, CI/CD, Jira
+- **Cloud and tooling:** AWS S3, CloudFront Functions, Google Tag Manager (server-side), Strapi, Figma, Git, GitHub Actions, Jest, Vitest, React Testing Library, CI/CD, Jira
 
 ## Engineering interests
 
@@ -35,4 +36,4 @@ Frontend performance, server-side rendering, real-time collaboration, API design
 
 ## Connect
 
-[LinkedIn](PASTE-YOUR-LINKEDIN-ADDRESS-HERE)
+[LinkedIn](https://www.linkedin.com/in/nikeshc)
