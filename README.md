@@ -1,7 +1,6 @@
 # Nikesh C
 
-**Frontend Engineer | React.js, TypeScript, JavaScript**
-The Nilgiris, India
+**Frontend Engineer | React.js, TypeScript, JavaScript** · The Nilgiris, India
 
 I build and maintain high-traffic e-commerce web applications. Over 4+ years at CaratLane I have worked across the frontend and the backend layers that support it: server-side rendering, API aggregation, authentication flows, analytics and performance.
 
@@ -16,37 +15,24 @@ I build and maintain high-traffic e-commerce web applications. Over 4+ years at 
 - Built a Backend-for-Frontend layer that aggregates multiple APIs through server-to-server calls
 - Implemented passwordless and social login, and server-side Google Tag Manager with Stape
 
+## Featured projects
+
+| Project | What it shows |
+| --- | --- |
+| [Corkboard](https://github.com/Nikeoo7/corkboard) | A real-time collaborative sticky-note board. Several people edit at once and changes merge cleanly (Yjs CRDTs over WebSockets), with live cursors, edit and view-only share links, and boards saved in MongoDB. Keyboard and screen-reader friendly, dark mode, export. Tested with random simulated people on a bad network, repeatable from a seed, run in CI. Next.js, Node, TypeScript. |
+| [WebVitals Watch](https://github.com/Nikeoo7/webVitalsWatch) | Full-stack Core Web Vitals monitor: Next.js, Express and MongoDB. Scheduled Lighthouse checks, trend charts, regression alerts, JWT auth with rotating refresh tokens, and tests and CI. |
+
 ## Technical skills
 
-- **Frontend:** React.js, Next.js, Redux, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Emotion, React Router
+- **Frontend:** React.js, Next.js, Redux Toolkit, RTK Query, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Emotion, React Router
 - **Rendering and performance:** Server-side rendering, code splitting, lazy loading, virtualization, Core Web Vitals, Lighthouse
-- **Backend integration:** Node.js, Express, REST APIs, Backend-for-Frontend, MongoDB
+- **Backend and real-time:** Node.js, Express, REST APIs, Backend-for-Frontend, WebSockets, Yjs (CRDTs), MongoDB
 - **Cloud and tooling:** AWS S3, CloudFront Functions, Git, GitHub Actions, Jest, Vitest, React Testing Library, CI/CD, Jira
 
 ## Engineering interests
 
-Frontend performance, server-side rendering, API design between the UI and backend services, reliable authentication flows, and testing.
-
-## Featured projects
-
-| Project | What it shows |
-|---|---|
-| [WebVitals Watch](https://github.com/Nikeoo7/webVitalsWatch) | Full-stack Core Web Vitals monitor: Next.js, Express and MongoDB. Scheduled Lighthouse checks, trend charts, regression alerts, JWT auth with rotating refresh tokens, and tests and CI. |
-
-More projects will be added as they are published.
-
-<!--
-Uncomment each row only when the repository is public and complete.
-
-| Project | What it shows |
-|---|---|
-| [react-performance-lab](link) | Virtualization, code splitting, measured Core Web Vitals |
-| [checkout-auth-flow](link) | Multi-step checkout, OTP login, role-based UI, Redux, testing |
-| [bff-api-gateway](link) | API aggregation, error handling, caching |
-| [react-ssr-express](link) | Custom SSR on Node and Express |
-| [ui-component-library](link) | Accessible reusable components in TypeScript |
--->
+Frontend performance, server-side rendering, real-time collaboration, API design between the UI and backend services, reliable authentication flows, and testing.
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/nikeshc)
+[LinkedIn](PASTE-YOUR-LINKEDIN-ADDRESS-HERE)
